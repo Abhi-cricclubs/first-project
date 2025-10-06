@@ -2,7 +2,7 @@ import React from 'react'
 
 const button = () => {
   return (
-    <div>button</div>
+    <div> this is a button</div>
   )
 }
 
